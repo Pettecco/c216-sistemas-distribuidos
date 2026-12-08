@@ -1,0 +1,250 @@
+.header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 16px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  flex: 0 0 256px;
+  width: 256px;
+  transition: width 240ms cubic-bezier(0.2, 0, 0, 1), flex-basis 240ms
+    cubic-bezier(0.2, 0, 0, 1);
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.panelButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-icon-strong);
+  cursor: pointer;
+}
+
+.panelButton:hover {
+  background: var(--color-hover);
+}
+
+.segment {
+  display: flex;
+  align-items: center;
+  height: 31px;
+  margin: 0;
+  padding: 3px;
+  border: 1px solid var(--color-border);
+  border-radius: 7px;
+  background: var(--color-segment-track);
+}
+
+.segmentButton {
+  height: 25px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-tab-inactive);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.segmentActive {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-weight: 600;
+  box-shadow: 0 1px 1px rgb(0 0 0 / 6%);
+}
+
+.sync {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  padding: 0 13px;
+  border: 1px solid var(--color-control-border);
+  border-radius: 7px;
+  background: var(--color-surface);
+  color: var(--color-control-text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sync:disabled {
+  color: var(--color-text-secondary);
+  cursor: progress;
+}
+
+.syncIcon,
+.spin {
+  color: var(--color-brand);
+}
+
+.spin {
+  animation: spin 900ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation: none;
+  }
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 256px;
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--color-input-border);
+  border-radius: 7px;
+  background: var(--color-input-bg);
+}
+
+.searchIcon {
+  flex: 0 0 auto;
+  color: var(--color-search-icon);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 12px;
+  color: var(--color-text-primary);
+}
+
+.input::placeholder {
+  color: var(--color-search-icon);
+}
+
+.input:focus-visible {
+  outline: none;
+}
+
+.kbd {
+  height: 20px;
+  padding: 0 5px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-surface);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 18px;
+  color: var(--color-kbd);
+}
+
+.checkButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-check);
+  cursor: pointer;
+}
+
+.checkButton:hover {
+  background: var(--color-hover);
+}
+
+.checkButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.divider {
+  width: 1px;
+  height: 15px;
+  background: var(--color-divider-strong);
+}
+
+.language {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--color-icon-strong);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.language:hover {
+  background: var(--color-hover);
+}
+
+.languageCode {
+  line-height: 1;
+}
+
+.offline {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--color-warning-bg);
+  color: var(--color-warning-text);
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 1179px) {
+  .left {
+    flex: 0 0 auto;
+    width: auto;
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .search {
+    width: 180px;
+  }
+
+  .language {
+    display: none;
+  }
+
+  .divider {
+    display: none;
+  }
+}
