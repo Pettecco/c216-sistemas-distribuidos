@@ -1,6 +1,18 @@
 __pycache__/
 *.py[cod]
 .venv/
-.env
 .pytest_cache/
 .ruff_cache/
+.coverage
+htmlcov/
+.env
+.DS_Store
+
+# Local-only
+.vscode/
+
+# Frontend
+node_modules/
+dist/
+playwright-report/
+test-results/

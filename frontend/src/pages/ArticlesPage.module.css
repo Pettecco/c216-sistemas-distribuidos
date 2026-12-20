@@ -1,0 +1,52 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-bottom: 1px solid var(--color-warning-border);
+  background: var(--color-warning-bg);
+  color: var(--color-warning-text);
+  font-size: var(--text-base);
+}
+
+.banner button {
+  border: 0;
+  background: transparent;
+  color: var(--color-brand);
+  font-size: var(--text-base);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reader {
+  padding: var(--space-5);
+}
+
+.readerTitle {
+  margin: 0 0 var(--space-2);
+  font-size: var(--text-title);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.readerMeta {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-base);
+  color: var(--color-text-secondary);
+}
+
+.readerBody {
+  margin: 0;
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--color-text-body);
+  max-width: 54ch;
+}
+
+.readerLink {
+  display: inline-block;
+  margin-top: var(--space-4);
+  font-size: var(--text-base);
+  font-weight: 600;
+}
